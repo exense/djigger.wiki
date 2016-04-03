@@ -19,7 +19,7 @@ You should now see documents being inserted in the threaddump collection of your
 
 _Agent mode_ :
 * just set the following command line flags on the target jvms and make the jar files available on the underlying hos :
--javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\java-agent-{build_number_here}-SNAPSHOT.jar=port:{your_agent_port_here} Then see client side configuration below.
+**-javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\java-agent-{build_number_here}-SNAPSHOT.jar=port:{your_agent_port_here}**. Then see client side configuration below.
 
 _Any other mode, directly using the client_ :
 * set your java path in the startClient script of the djigger/client/bin folder
