@@ -9,7 +9,11 @@ _Collector mode_ :
 * configure your collectorConf file so as to set the retention policy (TTL) you want, in seconds and configure your db host
 * configure your JMX connections (either via XML format or simple flat CSV lines, as showcased in the example file), in the djigger/collector/conf folder (you can set as many key-values as you want to tag your thread dumps and query them later on via the store functionality in the client)
 * make sure that your target JVM's are JMX enabled. You need the following command line flags to be set : 
-``-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_remote_port_here} -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false``
+```
+-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_remote_port_here} 
+-Dcom.sun.management.jmxremote.authenticate=false 
+-Dcom.sun.management.jmxremote.ssl=false
+```
 * start your mongoDB instance and then start the collector (startCollector script in the /bin folder)
 
 You should now see documents being inserted in the threaddump collection of your mongoDB instance JVM, which means that the target JVM is being monitored. You can now go to the client section down below and start analyzing your data!
