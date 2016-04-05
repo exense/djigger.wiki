@@ -10,7 +10,7 @@ _Collector mode_ :
 * configure your JMX connections (either via XML format or simple flat CSV lines, as showcased in the example file), in the djigger/collector/conf folder (you can set as many key-values as you want to tag your thread dumps and query them later on via the store functionality in the client)
 * make sure that your target JVM's are JMX enabled. You need the following command line flags to be set : 
 ```
--Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_remote_port_here} 
+-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_port} 
 -Dcom.sun.management.jmxremote.authenticate=false 
 -Dcom.sun.management.jmxremote.ssl=false
 ```
@@ -19,8 +19,12 @@ _Collector mode_ :
 You should now see documents being inserted in the threaddump collection of your mongoDB instance JVM, which means that the target JVM is being monitored. You can now go to the client section down below and start analyzing your data!
 
 _Agent mode_ :
-* just set the following command line flags on the target jvms and make the jar files available on the underlying hos :
-**-javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\java-agent-{build_number_here}-SNAPSHOT.jar=port:{your_agent_port_here}**. Then see client side configuration below.
+* just set the following command line flags on the target jvms and make the jar files available on the underlying host :
+```
+-javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\java-agent-{build_number_here}-SNAPSHOT.jar=port:{your_agent_port_here}
+```
+
+Then see client side configuration below.
 
 _Any other mode, directly using the client_ :
 * set your java path in the startClient script of the djigger/client/bin folder
