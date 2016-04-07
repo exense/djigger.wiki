@@ -1,3 +1,3 @@
-We believe most of the top-level features are fairly intuitive and the feature page available on [denkbar.io](http://denkbar.io/tooling/djigger/) should be enough to get you started with the sampler. We strongly recommend using the JMX connector as a starter.
+As a first step toward documenting djigger's functionality, we set up a feature page available on [denkbar.io] : (http://denkbar.io/tooling/djigger/). It should be enough to get you started. We strongly recommend using the JMX connector as a starter, as it is one of the simplest ways to connect to a remote JVM and use the sampler mode of djigger.
 
-We will add more pages here as time goes on, as well as detailled case studies on our website to illustrate our points.
+We will add more pages here as time goes on, as well as detailled case studies on our website to illustrate our points. Contributions are of course welcome as well!
