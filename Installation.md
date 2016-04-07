@@ -5,9 +5,11 @@ Requirements : a running mongoDB instance (preferably 3.0+), and open JMX ports 
 Here's what you need to do after downloading a release archive or building the jars.
 
 _Collector mode_ : 
-* set your java and mongoDB paths (location of the mongoDB binaries) in the startCollector.bat or .sh file of the djigger/collector/bin folder (depending whether you're running the collector on a windows or unix platform)
+* if the binaries aren't accessible via your system PATH variable, set your java and mongoDB paths (location of the mongoDB binaries) in the startCollector.bat or .sh file of the djigger/collector/bin folder (depending whether you're running the collector on a windows or unix platform)
 * configure your collectorConf file so as to set the retention policy (TTL) you want, in seconds and configure your db host
 * configure your JMX connections (either via XML format or simple flat CSV lines, as showcased in the example file), in the djigger/collector/conf folder (you can set as many key-values as you want to tag your thread dumps and query them later on via the store functionality in the client)
+    - If XML : the attributes are listed as nested entries, just open the example given in the Collector.xml file, and you should be able to configure your JMX connection easily
+    - If CSV : all you need is to set a few attributes on each line, representing a different connection. The columns work as follows : `hostname;jmx_port_number;jmx_user;path_to_file_containing_jmx_password;sampling_rate;attribute_key_1;attribute_value_1;attribute_key_n;attribute_value_n;`
 * make sure that your target JVM's are JMX enabled. You need the following command line flags to be set : 
 ```
 -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_port} 
