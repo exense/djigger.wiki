@@ -1,10 +1,13 @@
 # Installation
 
-Requirements : a running mongoDB instance (preferably 3.0+), and open JMX ports on the monitored JVM, java 6+
+Requirements : 
 
 Here's what you need to do after downloading a release archive or building the jars.
 
 _Collector mode_ : 
+
+local mongoDB binaries (mongod daemon, preferably 3.0+), open JMX ports on the monitored JVM, java 6+ JRE or JDK (JDK needed for process attach)
+
 * if the binaries aren't accessible via your system PATH variable, set your java and mongoDB paths (location of the mongoDB binaries) in the startCollector.bat or .sh file of the djigger/collector/bin folder (depending whether you're running the collector on a windows or unix platform)
 * configure your collectorConf file so as to set the retention policy (TTL) you want, in seconds and configure your db host
 * configure your JMX connections (either via XML format or simple flat CSV lines, as showcased in the example file), in the djigger/collector/conf folder (you can set as many key-values as you want to tag your thread dumps and query them later on via the store functionality in the client)
@@ -29,6 +32,9 @@ _Agent mode_ :
 Then see client side configuration below.
 
 _Any other mode, directly using the client_ :
+
+The only requirement is access to a JRE (or JDK for process attach, because the tools.jar needs to be on the classpath, and the same jdk version as the target JVM has to be used).
+
 * set your java path in the startClient script of the djigger/client/bin folder
 * connect to the target JVM(s) via the plugin of your choice (JMX, process attach, agent) or parse an aggregate of thread dumps from a jstack file (kill -3 PID)
 * start analyzing your trees of thread dumps with the various filtering, aggregation and visualization functions of djigger! More documentation and case studies coming soon on how to best take advantage of djigger's functionalities!
