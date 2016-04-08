@@ -31,7 +31,13 @@ _Agent mode_ :
 -javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\java-agent-{build_number_here}-SNAPSHOT.jar=port:{your_agent_port_here}
 ```
 
-Then see client side configuration below.
+Then see client side configuration at the bottom of this page.
+
+_Process attach_ :
+
+* all you need to do is to add the tools.jar file from the corresponding JDK (needs to be the same version as the target JVM) to the client's classpath.
+
+Then see client side configuration at the bottom of this page.
 
 _Any other mode, directly using the client_ :
 
