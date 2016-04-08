@@ -4,6 +4,8 @@
 
 Here's what you need to do after downloading a release archive or building the jars.
 
+If you're only interested in sampling via direct JMX connection, thread dump parsing or process attach and do not wish to set up a 24/7 monitoring collector or use instrumentation, skip directly to the last section ( "Any other mode, directly using the client" ).
+
 _Collector mode_ : 
 
 Requirements :  local mongoDB binaries (mongod daemon, preferably 3.0+), open JMX ports on the monitored JVM, java 6+ JRE or JDK (JDK needed for process attach)
