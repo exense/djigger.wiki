@@ -1,3 +1,5 @@
 As a first step toward documenting djigger's functionality, we set up a feature page available on [denkbar.io] : (http://denkbar.io/tooling/djigger/). It should be enough to get you started. We strongly recommend using the JMX connector as a starter, as it is one of the simplest ways to connect to a remote JVM and use the sampler mode of djigger.
 
+You can then start playing with the stacktrace filter (top one in the tree view) and node filter (lower one in the tree view). They'll help you analyze the threads and parts of the code that you're interested in. Each node has a stacktrace count and a percentage of stacks calculated from the root down.
+
 We will add more pages here as time goes on, as well as detailled case studies on our website to illustrate our points. Contributions are of course welcome as well!
