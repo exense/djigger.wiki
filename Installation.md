@@ -38,5 +38,5 @@ _Any other mode, directly using the client_ :
 The only requirement is access to a JRE (or JDK for process attach, because the tools.jar needs to be on the classpath, and the same jdk version as the target JVM has to be used).
 
 * set your java path in the startClient script of the djigger/client/bin folder
-* connect to the target JVM(s) via the plugin of your choice (JMX, process attach, agent) or parse an aggregate of thread dumps from a jstack file (kill -3 PID)
+* connect to the target JVM(s) via the plugin of your choice (JMX, process attach, agent or Store, if you set up a collector) or parse an aggregate of thread dumps from a jstack output file (or by sending multiple SIGQUIT signals to the JVM, using kill -3 PID on UNIX, and Ctrl+Break on Windows)
 * start analyzing your trees of thread dumps with the various filtering, aggregation and visualization functions of djigger! More documentation and case studies coming soon on how to best take advantage of djigger's functionalities!
