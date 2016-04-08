@@ -1,12 +1,12 @@
 # Installation
 
-Requirements : 
+
 
 Here's what you need to do after downloading a release archive or building the jars.
 
 _Collector mode_ : 
 
-local mongoDB binaries (mongod daemon, preferably 3.0+), open JMX ports on the monitored JVM, java 6+ JRE or JDK (JDK needed for process attach)
+Requirements :  local mongoDB binaries (mongod daemon, preferably 3.0+), open JMX ports on the monitored JVM, java 6+ JRE or JDK (JDK needed for process attach)
 
 * if the binaries aren't accessible via your system PATH variable, set your java and mongoDB paths (location of the mongoDB binaries) in the startCollector.bat or .sh file of the djigger/collector/bin folder (depending whether you're running the collector on a windows or unix platform)
 * configure your collectorConf file so as to set the retention policy (TTL) you want, in seconds and configure your db host
