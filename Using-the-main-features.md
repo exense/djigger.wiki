@@ -14,7 +14,7 @@ The percentage is calculated based on top level node (root of the tree).
 
 The stacktrace filter will modify the tree based on your query in order to filter it and reduce it so as to only see the branches you're interested in. That allows you to filter out the noise of all of the threads that do nothing in the JVM or that do things you're not currently interested in. Let's say you're only interested in the stacktrace that have something to do with the io.djigger packages, just type the following text in and hit RETURN :
 
-```io.djigger```
+``` io.djigger ```
 
 ## Node filter
 
