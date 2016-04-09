@@ -35,7 +35,15 @@ Only requirement : the following flags need to be set on the command line the re
 
 ## Store mode
 
-Requirements :  installing a collector (go to the " Installing a collector"section, down below)
+0. Requirements :  installing a collector (go to the " Installing a collector"section, down below)
+
+1. Click the "Store" connector mode and provide the hostname on which the mongoDB instance of the collector is hosted (the client will directly connect to the mongoDB instance).
+
+2. Query your samples in the new filter found at the very top of the screen, next to the date range selector. You can query the properties that you set in the collector configuration, this is why it's important to set your own attributes there.
+
+For example, I can query the key values provided in the sample CSV file by executing the following query :
+
+`env=myPc and app=test and myAttributeKeyX=myAttributeValueX and ( node=1 or node=2)`
 
 ## Installing a collector
 
