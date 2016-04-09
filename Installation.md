@@ -25,11 +25,13 @@ Only requirement : the following flags need to be set on the command line the re
 2. Connect and start sampling by hitting the Play button and then refreshing the view by clicking the button with the circling blue arrows.
 
 ## Agent mode
-1. just set the following command line flags on the target jvms and make the jar files available on the underlying host :
+
+1. Just set the following command line flags on the target jvms and make the jar files available on the underlying host :
+
 ```
 -javaagent:{path_to_the_djigger_folder_here}\djigger\agent\lib\javaagent.jar=port:{your_agent_port_here}
 ```
-2. you can find our javaagent Jar File in the "agent" folder of the zip archive.
+2. If djigger isn't installed on the remote machine, you can just copy our javaagent Jar File from the "agent" folder of the zip archive and reference it locally in the command line of the remove JVM by setting the javaagent flag above.
 
 ## Store mode
 
