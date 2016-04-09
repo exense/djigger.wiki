@@ -1,6 +1,4 @@
-# Installation 
-
-## Quick Client Setup
+# Quick Client Setup
 
 1. Download the zip archive of our latest release in the [Release section](https://github.com/denkbar/djigger/releases) of our github repository or via direct download from the Download section on our [web page](http://denkbar.io/tooling/djigger/) .
 
@@ -25,7 +23,7 @@ Only requirement : the following flags need to be set on the command line the re
 
 2. Connect and start sampling by hitting the Play button and then refreshing the view by clicking the button with the circling blue arrows.
 
-## Agent mode
+# Agent mode
 
 1. Just set the following command line flags on the target jvms and make the jar files available on the underlying host :
 
@@ -34,7 +32,7 @@ Only requirement : the following flags need to be set on the command line the re
 ```
 2 . If djigger isn't installed on the remote machine, you can just copy our javaagent Jar File from the "agent" folder of the zip archive and reference it locally in the command line of the remove JVM by setting the javaagent flag above.
 
-## Store mode
+# Store mode
 
 0. Requirements :  installing a collector (go to the " Installing a collector"section, down below)
 
@@ -74,13 +72,13 @@ hostname;jmx_port_number;jmx_user;path_to_file_containing_jmx_password;sampling_
 You should now see documents being inserted in the threaddump collection of your mongoDB instance JVM, which means that the target JVM is being monitored. You can use the Store connector of the client to query your data !
 
 
-## Process attach
+# Process attach
 
 1. Add the tools.jar file from the corresponding JDK (needs to be the same version as the target JVM) to your client's classpath. You'll find it under `jdk_1.x.y_z/lib`
 
 2. Start your djigger client and use the process attach connector to connect to the process you want. The available Java processes will appear in the list.
 
-## jstack output files
+# jstack output files
 
 1. start your djigger client
 
