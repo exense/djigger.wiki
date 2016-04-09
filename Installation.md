@@ -27,7 +27,7 @@ Only requirement : the following flags need to be set on the command line the re
 ## Agent mode
 1. just set the following command line flags on the target jvms and make the jar files available on the underlying host :
 ```
--javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\javaagent.jar=port:{your_agent_port_here}
+-javaagent:{path_to_the_djigger_folder_here}\djigger\agent\lib\javaagent.jar=port:{your_agent_port_here}
 ```
 2. you can find our javaagent Jar File in the "agent" folder of the zip archive.
 
