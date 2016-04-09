@@ -10,7 +10,7 @@
 
 _We strongly recommend using the JMX connector as a starter, as it is one of the simplest ways to connect to a remote JVM and use the sampler mode of djigger._
 
-## Direct JMX Connection
+# Direct JMX Connection
 
 Only requirement : the following flags need to be set on the command line the remote JVM :
 ```
