@@ -1,0 +1,1 @@
+A more general description of the tool as well as links to the downloads and docs can be found at: http://denkbar.io/tooling/djigger
