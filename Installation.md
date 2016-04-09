@@ -55,7 +55,10 @@ For example, I can query the key values provided in the sample CSV file by execu
 
 3 configure your list of JMX connections (either via XML format or simple flat CSV lines), in the djigger/collector/conf folder (you can set as many key-values as you want to tag your thread dumps and query them later on via the store functionality in the client)
     - If XML : the attributes are listed as nested entries and the JMX properties as leaves, just open the example given in the Collector.xml file, and you should be able to configure your JMX connection easily
-    - If CSV : all you need is to set a few attributes on each line, representing a different connection. The columns work as follows : ```hostname;jmx_port_number;jmx_user;path_to_file_containing_jmx_password;sampling_rate;attribute_key_1;attribute_value_1;attribute_key_n;attribute_value_n;```
+    - If CSV : all you need is to set a few attributes on each line, representing a different connection. The columns work as follows : 
+```
+hostname;jmx_port_number;jmx_user;path_to_file_containing_jmx_password;sampling_rate;attribute_key_1;attribute_value_1;attribute_key_n;attribute_value_n;
+```
 
 4 make sure that your target JVM's are JMX enabled. You need the following command line flags to be set : 
 
