@@ -31,7 +31,7 @@ Only requirement : the following flags need to be set on the command line the re
 ```
 -javaagent:{path_to_the_djigger_folder_here}\djigger\agent\lib\javaagent.jar=port:{your_agent_port_here}
 ```
-2. If djigger isn't installed on the remote machine, you can just copy our javaagent Jar File from the "agent" folder of the zip archive and reference it locally in the command line of the remove JVM by setting the javaagent flag above.
+2 . If djigger isn't installed on the remote machine, you can just copy our javaagent Jar File from the "agent" folder of the zip archive and reference it locally in the command line of the remove JVM by setting the javaagent flag above.
 
 ## Store mode
 
