@@ -1,6 +1,6 @@
 # Welcome to the djigger wiki!
 
-These pages are still under construction and content is being added, corrected and refined on a daily basis, so please check out the wiki again in a few days if the information you're looking for is missing or provide us with direct feedback using the communication means described on our contact page.
+These pages are still under construction and content is being added, corrected and refined on a daily basis, so please check out the wiki again in a few days if the information you're looking for is missing or provide us with direct feedback using the communication means described on our contact page at http://denkbar.io/contact/ .
 
 # A short introduction to djigger.
 
