@@ -2,13 +2,17 @@ As a first step toward documenting djigger's functionality, we set up a feature 
 
 # Key Features of the sampler
 
-## The logic behind the thread stack aggregation
+## The logic behind thread stack aggregation
 
 Our sampler is based on the idea of grouping stacktraces that have identical paths, and then splitting the tree when the leaves diverge. Therefore, next to each node in the trees, you'll see a stacktrace count in the tree (between brackets : [20]) and a percentage (for instance "7%") : 
 
 `io.djigger.collector.test.BasicJMXJVM.main  7%   [20]`
 
 The percentage is calculated based on top level node (root of the tree).
+
+This allows you to group not only stacktraces coming from the same thread or transaction _over time_, but also stacktraces coming from different threads doing the same thing (and which are likely having the same problem). This is a very powerful feature.
+
+Of course the thread timeline allows for filtering as well and will let you identify stacktraces coming from a specific thread in a specific time window (see the section "Thread Timeline").
 
 ## Stacktrace filter
 
@@ -38,6 +42,7 @@ regex will come in one of the upcoming releases.
 
 coming soon
 
+# Thread timeline
 
 # Key Features of the Agent
 
