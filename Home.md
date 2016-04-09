@@ -4,8 +4,8 @@ These pages are still under construction and content is being added, corrected a
 
 # A short introduction to djigger.
 
-&nbsp
-&nbsp
+<p>
+<p>
 
 <p align="center">
 <img src ="http://denkbar.io/media/filer_public/e5/d6/e5d68412-69f2-4646-8eed-5477c86eec06/djigger_simple.png" />
