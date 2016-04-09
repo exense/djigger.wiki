@@ -38,15 +38,7 @@ At this point :
 
 regex will come in one of the upcoming releases.
 
-# Key Features of the Store
-
-coming soon
-
 # Thread timeline
-
-coming soon
-
-# Key Features of the Agent
 
 coming soon
 
