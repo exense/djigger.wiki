@@ -18,6 +18,7 @@ Only requirement : the following flags need to be set on the command line the re
 -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port={your_jmx_port} 
 -Dcom.sun.management.jmxremote.authenticate=false 
 -Dcom.sun.management.jmxremote.ssl=false
+```
 
 1. Choose JMX and enter the hostname & JMX port number of the remote JVM which you want to monitor. If a user and password authentication is used on the remote JVM side, you need to provide those as well.
 
