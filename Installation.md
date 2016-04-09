@@ -10,6 +10,7 @@
 
 3. Once the GUI opens, click the "+" sign to choose a connector.
 
+_We strongly recommend using the JMX connector as a starter, as it is one of the simplest ways to connect to a remote JVM and use the sampler mode of djigger._
 
 ## Direct JMX Connection
 
