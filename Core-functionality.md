@@ -1,6 +1,6 @@
 As a first step toward documenting djigger's functionality, we set up a feature page available on [denkbar.io] : (http://denkbar.io/tooling/djigger/) and we are now working on improving this section.
 
-# Key Features of the sampler
+# Aggregation
 
 ## The logic behind thread stack aggregation
 
@@ -10,9 +10,13 @@ Our sampler is based on the idea of grouping stacktraces that have identical pat
 
 The percentage is calculated based on top level node (root of the tree).
 
+## Why does it work
+
 This allows you to group not only stacktraces coming from the same thread or transaction _over time_, but also stacktraces coming from different threads doing the same thing (and which are likely having the same problem). This is a very powerful feature.
 
 Of course the thread timeline allows for filtering as well and will let you identify stacktraces coming from a specific thread in a specific time window (see the section "Thread Timeline").
+
+# Filtering functionality
 
 ## Stacktrace filter
 
@@ -27,7 +31,7 @@ The node filter is designed as clarity and analytic filter. It allows you to fil
 ``` NOT (sun OR invoke)```
 
 
-# List of supported operators
+## List of supported operators
 
 At this point :
 
@@ -36,11 +40,18 @@ At this point :
 * `NOT`
 * `( )`
 
-regex will come in one of the upcoming releases.
+Regex support is in our plans.
 
-# Thread timeline
+# Visualization
 
-coming soon
+## Tree View & Reverse Tree View
 
+[placeholder]
 
-We will add more pages here as time goes on, as well as detailled case studies on our website to illustrate our points. Contributions are of course welcome as well!
+## Block view & Reverse Block View
+
+[placeholder]
+
+## Thread timeline
+
+[placeholder]
