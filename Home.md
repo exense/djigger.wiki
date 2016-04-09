@@ -1,1 +1,13 @@
-Welcome to the djigger wiki!
+# Welcome to the djigger wiki!
+
+These pages are still under construction and content is being added, corrected and refined on a daily basis, so please check out the wiki again in a few days if the information you're looking for is missing or provide us with direct feedback using the communication means described on our contact page.
+
+# A short introduction to djigger.
+
+djigger is a production-ready performance analysis and monitoring solution for java applications which relies primarily on an advanced round-the-clock sampler and an agent mode for instrumentation. The client contains all the means necessary to connect to a target JVM (standard JMX connection capability, process attach, a jstack output parser, etc). Store mode is a direct connection to the mongoDB instance used to persist the samples taken by our headless collector. TTL functionality at the threaddump collection level allows the user to monitor his java apps 24/7 without having to worry about running out of space.
+
+# Why another profiler and APM?
+
+While we find some of the newer open source projects highly interesting, we felt we needed to release djigger publicly. We believe there is simply no other sampler that comes close to bringing the same amount and quality of functionality and also that there isn't much more missing to be able to turn the tool into a full-featured APM.
+
+Also djigger is the result of years of iterations analyzing the performance of hundreds of applications and pouring our experience straight back into the tool. So whether you want to use it, fork our code or contribute to our project, we're simply happy to share our experience and give people an opportunity to benefit from it. That's what open source is about.
