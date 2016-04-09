@@ -22,9 +22,6 @@ The node filter is designed as clarity and analytic filter. It allows you to fil
 
 ``` NOT (sun OR invoke)```
 
-# Key Features of the Store
-
-coming soon
 
 # List of supported operators
 
@@ -35,7 +32,12 @@ At this point :
 * `NOT`
 * `( )`
 
-regex will come soon.
+regex will come in one of the upcoming releases.
+
+# Key Features of the Store
+
+coming soon
+
 
 # Key Features of the Agent
 
