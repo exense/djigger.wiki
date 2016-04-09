@@ -24,14 +24,14 @@ Only requirement : the following flags need to be set on the command line the re
 
 2. Connect and start sampling by hitting the Play button and then refreshing the view by clicking the button with the circling blue arrows.
 
-## Agent mode :
+## Agent mode
 1. just set the following command line flags on the target jvms and make the jar files available on the underlying host :
 ```
 -javaagent:{path_to_the_djigger_agent_folder_here}\djigger\agent\lib\javaagent.jar=port:{your_agent_port_here}
 ```
 2. you can find our javaagent Jar File in the "agent" folder of the zip archive.
 
-## Store mode : 
+## Store mode
 
 Requirements :  installing a collector (go to the " Installing a collector"section, down below)
 
@@ -60,7 +60,7 @@ Requirements :  installing a collector (go to the " Installing a collector"secti
 You should now see documents being inserted in the threaddump collection of your mongoDB instance JVM, which means that the target JVM is being monitored. You can use the Store connector of the client to query your data !
 
 
-## Process attach_ :
+## Process attach
 
 1. Add the tools.jar file from the corresponding JDK (needs to be the same version as the target JVM) to your client's classpath. You'll find it under `jdk_1.x.y_z/lib`
 
