@@ -5,6 +5,8 @@ These pages are still under construction and content is being added, corrected a
 # A short introduction to djigger.
 
 Thank you for your interest in our software. Here's a short introduction to digger.
+
+
 <p>
 
 <p align="center">
