@@ -1,6 +1,6 @@
 # Welcome to the djigger wiki!
 
-These pages are still under construction and content is being added, corrected and refined on a daily basis, so please check out the wiki again in a few days if the information you're looking for is missing or provide us with direct feedback using the communication means listed on our contact page at http://denkbar.io/contact/ .
+We hope you'll enjoy browsing our documentation. More content is added on a daily basis, but if you have any question, please use the communication means listed on our contact page at http://denkbar.io/contact/ . We'll be happy to answer them.
 
 <p align="center">
 <img src ="http://denkbar.io/media/filer_public/e5/d6/e5d68412-69f2-4646-8eed-5477c86eec06/djigger_simple.png" />
