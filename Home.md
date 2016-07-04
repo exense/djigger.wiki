@@ -10,6 +10,10 @@ We hope you'll enjoy browsing our documentation. More content is added on a dail
 
 djigger is a production-ready performance analysis and monitoring solution for java applications which relies primarily on an advanced round-the-clock sampler and an agent mode for instrumentation. The client contains all the means necessary to connect to a target JVM (standard JMX connection capability, process attach, etc) or to analyze it's behaviour offline or post-mortem (via djigger's saved sessions, persistence store or jstack output parser). Store mode is a direct connection to the mongoDB instance used to persist the samples taken by our headless collector. TTL functionality at the threaddump collection level allows the user to monitor his java apps 24/7 without having to worry about running out of space. Scalability and performance is managed by the native capabilities of the underlying mongoDB-backed Persistence Store (via setting secondary indexes on custom attributes and using mongoDB's scalable collections).
 
+# A quick overview of the technical architecture
+
+![technical overview](http://denkbar.io/media/filer_public/36/cb/36cbec01-c63d-4c70-8d79-16e24291a2be/architecture.png)
+
 # Why another profiler and APM?
 
 While we find some of the newer open source projects highly interesting, we felt we needed to release djigger publicly. We believe there is simply no other sampler that comes close to bringing the same level of quality and functionality and also that there isn't much more missing to be able to turn the tool into a full-featured APM.
