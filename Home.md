@@ -18,7 +18,7 @@ Here's a non-exhaustive list of what's changed in 1.5.1 :
 
 * Agent subscriptions
     * We've introduced a subscription mechanism which allows you to apply tracers on any given JVM
-    * The subscriptions we've added in the "out of the box" version are Http client and Servlet tracers, which features correlation id injection for distributed transaction tracing
+    * The default subscriptions we've added are Http client and Servlet tracers, which feature correlation id injection for distributed transaction tracing, and also a SQL tracer for analysis of query duration based on the text of the query
     * You can extend the subscription mechanism via our API, using javaassist semantics
     * The API and agent subscription functionality hasn't been documented yet (it will be soon), but you can already take a look at our sample connection config files if you wish to use them
 
