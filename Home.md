@@ -14,6 +14,7 @@ Here's a non-exhaustive list of what's changed in 1.5.1 :
     * Views for listing instrumentation events and dynamic subscriptions have been added
     * A Sequence Tree view for visualizing transactions has been added
     * Drill down functionality (right click menu entry) has been added for navigating distributed transactions (assuming you're using agent subscriptions)
+    * Bugfixed the time picker in Store mode so that the 5 minute interval (for example) is always refreshed upon click
 
 * Agent subscriptions
     * We've introduced a subscription mechanism which allows you to apply tracers on any given JVM
