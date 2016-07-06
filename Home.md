@@ -1,3 +1,33 @@
+# Release notes of version 1.5.1
+
+Here's a non-exhaustive list of what's changed in 1.5.1 :
+
+* Collector config
+
+    * Collector configuration now only requires one command line flag ("collectorConfig"), the connection file pointers are now defined as a list of paths inside the collector's config file.
+    * You can now define as many connection files as you wish.
+    * You can now point at a folder or multiple folders, which will be browsed reccursively and searched for xml and csv file extensions, allowing you to dispatch and organize your config giles as you wish
+
+* Client views and functionality
+    * A new toggle has been added for estimating call counts in the tree views
+    * A thread name filter has been added
+    * Views for listing instrumentation events and dynamic subscriptions have been added
+    * A Sequence Tree view for visualizing transactions has been added
+    * Drill down functionality (right click menu entry) has been added for navigating distributed transactions (assuming you're using agent subscriptions)
+
+* Agent subscriptions
+    * We've introduced a subscription mechanism which allows you to apply tracers on any given JVM
+    * The subscriptions we've added in the "out of the box" version are Http client and Servlet tracers, which features correlation id injection for distributed transaction tracing
+    * You can extend the subscription mechanism via our API, using javaassist semantics
+    * The API and agent subscription functionality hasn't been documented yet (it will be soon), but you can already take a look at our sample connection config files if you wish to use them
+
+* Mac / OSX support
+    * The following bug fixes have been applied :
+        * Can't pick a file name at session export time when using the system specific file chooser (aqua LookAndFeel)
+        * Right key and left key events don't open and close children in the tree views
+    * Start scripts (.command file extensions in the bin folder) for Max OS have been added
+
+
 # Welcome to the djigger wiki!
 
 We hope you'll enjoy browsing our documentation. More content is added on a daily basis, but if you have any question, please use the communication means listed on our contact page at http://denkbar.io/contact/ . We'll be happy to answer them.
