@@ -42,7 +42,7 @@ djigger is a production-ready performance analysis and monitoring solution for j
 
 # Technical architecture overview (APM mode)
 
-Please note that almost all functionality is also accessible in a "standalone". The client then connects directly to the target JVMs and you don't have to install a collector nor mongoDB.
+Please note that almost all functionality is also accessible in the "standalone" mode, meaning that you only have to start the client. The client then connects directly to the target JVMs and you don't have to install a collector nor mongoDB.
 
 ![technical overview](http://denkbar.io/media/filer_public/36/cb/36cbec01-c63d-4c70-8d79-16e24291a2be/architecture.png)
 
